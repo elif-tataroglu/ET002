@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f1e5">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ET002">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<title>ET002</title>
+</head>
+<body>
+<main class="app">
+<header class="topbar">
+<button class="brand" data-view="home">ET002</button>
+<button class="streak-mini" data-view="progress"><span id="headerStreak">0</span><small>DAY STREAK</small></button>
+</header>
+
+<section id="home" class="view active">
+<div class="hero">
+<p class="eyebrow" id="todayLabel"></p>
+<h1>Show up.<br><em>Again.</em></h1>
+<button id="checkinButton" class="orb-wrap">
+<div id="growthOrb" class="growth-orb"><span id="orbText">CHECK IN</span></div>
+</button>
+<div class="hero-copy">
+<strong id="homeStreak">0 day streak</strong>
+<p id="motivationText"></p>
+</div>
+</div>
+
+<section class="today-card">
+<div><span>TODAY</span><h2 id="todayStatus">Not checked in yet</h2></div>
+<span id="todayMark" class="today-mark">○</span>
+</section>
+
+<section class="milestone-preview">
+<div class="section-head">
+<div><span>NEXT MILESTONE</span><h2 id="nextMilestoneTitle">First check-in</h2></div>
+<strong id="nextMilestoneCount">1</strong>
+</div>
+<div class="milestone-track"><span id="milestoneTrackFill"></span></div>
+<p id="nextMilestoneText"></p>
+</section>
+
+<section class="calendar-preview">
+<div class="section-head">
+<div><span>LAST 14 DAYS</span><h2>Consistency</h2></div>
+<button data-view="progress">VIEW ALL</button>
+</div>
+<div id="miniCalendar" class="mini-calendar"></div>
+</section>
+</section>
+
+<section id="milestones" class="view">
+<div class="page-intro"><span class="eyebrow">YOUR JOURNEY</span><h1>Small proof.<br><em>Big identity.</em></h1><p>Each milestone is unlocked by showing up, one day at a time.</p></div>
+<div id="milestoneGrid" class="milestone-grid"></div>
+</section>
+
+<section id="progress" class="view">
+<div class="page-intro"><span class="eyebrow">PROGRESS</span><h1>Your rhythm.</h1><p>Not perfection. Evidence.</p></div>
+<div class="stat-grid">
+<article><span>CURRENT STREAK</span><strong id="currentStreakStat">0</strong></article>
+<article><span>LONGEST STREAK</span><strong id="longestStreakStat">0</strong></article>
+<article><span>TOTAL CHECK-INS</span><strong id="totalCheckinsStat">0</strong></article>
+<article><span>MILESTONES</span><strong id="unlockedStat">0</strong></article>
+</div>
+<section class="calendar-full-wrap">
+<div class="section-head"><div><span>LAST 35 DAYS</span><h2>Check-in history</h2></div></div>
+<div id="fullCalendar" class="full-calendar"></div>
+</section>
+<button id="resetButton" class="reset-button">RESET ALL DATA</button>
+</section>
+</main>
+
+<nav class="bottom-nav">
+<button class="active" data-view="home"><span>01</span>HOME</button>
+<button data-view="milestones"><span>02</span>MILESTONES</button>
+<button data-view="progress"><span>03</span>PROGRESS</button>
+</nav>
+
+<div id="celebration" class="celebration hidden">
+<button id="closeCelebration">×</button>
+<span class="overlay-brand">ET002</span>
+<div class="celebration-orb"><span id="celebrationText">DAY 1<br>DONE</span></div>
+<div class="celebration-bottom"><strong id="celebrationTitle">You showed up.</strong><span>Keep the promise alive tomorrow.</span></div>
+</div>
+<script src="/app.js" type="module"></script>
+</body>
+</html>
